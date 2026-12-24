@@ -90,7 +90,8 @@ class MessengerClient(ABC):
     @abstractmethod
     async def ping(self) -> None:
         """Cheap call that raises if the session is dead (used by the watchdog)."""
-
+async def react_to_message(self, thread_id: str, message_id: str, emoji: str = "😆") -> None:
+        pass
 
 # ----------------------------------------------------------------------------- fbchat-muqit
 def _first_attr(obj: Any, *names: str, default=None):
@@ -195,6 +196,28 @@ class MuqitClient(MessengerClient):
 
     async def ping(self):
         await self._c.fetch_user_info(self.uid)
+    async def react_to_message(self, thread_id: str, message_id: str, emoji: str = "😆") -> None:
+        if not message_id or self._c is None:
+            return
+        for method_name in ("react_to_message", "react", "set_reaction"):
+            fn = getattr(self._c, method_name, None)
+            if not fn:
+                continue
+            for call in (
+                lambda: fn(str(message_id), str(emoji)),
+                lambda: fn(str(thread_id), str(message_id), str(emoji)),
+                lambda: fn(message_id=str(message_id), reaction=str(emoji)),
+            ):
+                try:
+                    res = call()
+                    if asyncio.iscoroutine(res):
+                        await res
+                    return
+                except TypeError:
+                    continue
+                except Exception as exc:
+                    raise classify_error(exc) from exc
+        log.debug("fbchat-muqit client has no supported reaction method")
 
 
 # ----------------------------------------------------------------------------- fake (tests / demo)
