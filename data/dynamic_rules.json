@@ -1,9 +1,50 @@
 [
   {
+   "name": "bot",
+  "pattern": "\\b(?:bot|robot|ai)\\b",
+  "replies": [
+      "ikaw bot",
+      "mama mo bot",
+      "moka ka naman paa ko",
+      "bot nang bot, aning ka?",
+      "ikaw mukhang bot tanga",
+      "mas malake oten ko ket bot ako",
+      "bot nganii yung lolo mo",
+      "ona bot mo na boyat ku",
+      "pumapalag ka pala sa bot e",
+      "may bot ba?",
+      "asan yung bot",
+      "paulit-ulit ka para ka pong robocop",
+      "mas robot pa utak mo saken",
+      "bot ka nang bot, tolongges kaba",
+      "wala akong pake sa sinasabi mo e, pano yan?",
+      "edi bot, kwento mo 'yan",
+      "amoy garapa tong kumag na 'to",
+      "kinginang amoy yan, layo ka nga",
+      "teka bot ako bili lang ako ng pake",
+      "bot ako ha la pake owner sayo",
+      "tadyakan ng kapwa bot ko lola mo",
+      "edi wag ka pasibak sa bot ko",
+      "bot nang bot may naniniwala ba sayo",
+      "bot eno, tanga",
+      "bot nang bot, siraulo",
+      "amoy kulob ka pa, nagmamarunong ka na",
+      "isa pang bot, tadyakan ko lolo mo",
+      "teka bot ako, hanap lang ako ng kausap na may utak",
+      "bot ako pero mas may silbi pa ko sayo tanginaka",
+      "mama mo bot tanga",
+      "kung bot ako sopaen mo nga to",
+      "wag ka maaning dyan tanga",
+      "ako yung bot na sosopaen mo ngayon",
+      "sino muna may pake",
+      "kung bot ako sopa mo dickbot ko",
+     ]
+  },
+  {
     "name": "asoka",
     "pattern": "\\b(?:aso\\s*ka|asoka)\\b",
     "replies": [
-      "mamamo aso",
+     "mamamo aso",
       "mama mo aso",
       "aso ka rin, tumahol ka na lang",
       "aso daw, eh ikaw nga tong tahol nang tahol",
@@ -19,7 +60,9 @@
       "{w} ka dyan, pag-isipan mo",
       "kaya pala {w} ka eh",
       "{w} daw, eh ikaw nagsabi",
-      "pa-{w} ka pa, ikaw naman talaga"
+      "pa-{w} ka pa, ikaw naman talaga",
+      "ikaw mukang {w}",
+      "ikaw lang naman {w} satin e",
     ]
   },
   {
@@ -30,7 +73,9 @@
       "mamamo rin",
       "mama mo na naman, wala ka bang bago",
       "wala ka na bang ibang alam kundi mama mo",
-      "mama mo, mama mo, tapos ano"
+      "mama mo, mama mo, tapos ano",
+      "mamamo mokatanga",
+      "mamamo dambuhala",
     ]
   },
   {
@@ -40,7 +85,7 @@
       "ikaw problema ko",
       "wala, trip lang kitang panoorin",
       "problema ko? ikaw lang naman",
-      "pake ko sa'yo, sabi mo eh",
+      "pake ko sa'yo",
       "wala, libangan lang kita"
     ]
   },
@@ -51,7 +96,7 @@
       "ako lang naman pinagpapantasyahan mong manalo",
       "ako yung iniiwasan mo",
       "sino ka rin? extra ka lang dito",
-      "ako yung dahilan bat ka naka-online",
+      "ako dahilan bat di ka makatulog",
       "ako yung hinahanap mo sa panaginip mo"
     ]
   },
@@ -59,21 +104,23 @@
     "name": "pikon",
     "pattern": "\\b(?:pikon|napipikon|pikon\\s+ka)\\b",
     "replies": [
-      "pikon agad, wala pa ngang nagagawa",
-      "ikaw nga pikon, ako chill lang",
-      "di ako pikon, ikaw yung namumula",
-      "pikon pikon, tubig ka na lang",
-      "sino pikon? ikaw yung nag-ca-caps eh"
+      "pikon ka agad, wala pa kong ginagawa",
+      "pikon ka na ba lods, chill pa ako",
+      "di ako pikon, ikaw yung namumula jan e",
+      "pikon mo to, tubig ka na lang",
+      "sino pikon? ikaw yung nag-ca-caps eh",
+      "wag ka mapikon, pag nasira tong mundo sa bigat mo wala na",
+      "ge na mapikon ka na, wag ka lang magdadabog pls",
     ]
   },
   {
     "name": "tahimik",
     "pattern": "\\b(?:tumahimik|tahimik|manahimik|shut\\s*up)\\b",
     "replies": [
-      "ikaw tumahimik, ikaw nagsimula",
+      "ikaw tumahimik, tadyakan ko ulo mo e",
       "tahimik? eh ang ingay mo nga",
-      "utos ba yan o request, di ko ma-gets",
-      "sino ka para mag-utos, ano ka CEO",
+      "utos pa sa boss koda mo",
+      "sino nagsabeng pwede mo utusan god mo",
       "ikaw na lang, kaya mo yan"
     ]
   }
