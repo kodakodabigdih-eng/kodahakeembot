@@ -313,7 +313,12 @@ class BotEngine:
                     return await self.gate.send(thread, lambda: self._send_text(client, thread, final, reply_to))
 
                 await self.sender.deliver(thread, prepared, send)
-                self.stats["sent"] += 1
+                if reply_to:
+                    try:
+                     await client.react_to_message(thread, reply_to, "😆")
+                 except Exception as exc:
+                     log.debug("react failed: %s", exc)
+               self.stats["sent"] += 1
                 self.push_event("reply", f"{thread} [{label}/{prepared.social}] {prepared.text[:70]}")
                 return True
         except ThrottledError as exc:
