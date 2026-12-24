@@ -318,7 +318,7 @@ class BotEngine:
                      await client.react_to_message(thread, reply_to, "😆")
                     except Exception as exc:
                      log.debug("react failed: %s", exc)
-               self.stats["sent"] += 1
+                self.stats["sent"] += 1
                 self.push_event("reply", f"{thread} [{label}/{prepared.social}] {prepared.text[:70]}")
                 return True
         except ThrottledError as exc:
